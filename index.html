@@ -139,10 +139,10 @@ th,td{padding:8px 10px}
 <div class="overlay" id="overlay"></div>
 <aside class="sidebar" id="sidebar">
 <div class="sb-header"><div class="sb-title">🏢 一人公司工作台</div><div class="sb-subtitle">DAILY INTELLIGENCE DASHBOARD</div></div>
-<div class="sb-date"><div class="sb-date-label">📅 日期</div><div class="sb-date-item active"><span class="dot"></span>2026-11-28 周六</div></div>
+<div class="sb-date"><div class="sb-date-label">📅 日期</div><div class="sb-date-item active"><span class="dot"></span>2026-11-29 周日</div></div>
 <div class="sb-nav-label">📂 信息分类</div>
 <nav class="sb-nav">
-<div class="sb-nav-item active" data-rpt="news"><span class="sb-nav-icon">🌍</span><span class="sb-nav-text">新闻日报</span><span class="sb-nav-badge">23条</span></div>
+<div class="sb-nav-item active" data-rpt="news"><span class="sb-nav-icon">🌍</span><span class="sb-nav-text">新闻日报</span><span class="sb-nav-badge">20条</span></div>
 <div class="sb-nav-item" data-rpt="training"><span class="sb-nav-icon">📚</span><span class="sb-nav-text">培训行业</span><span class="sb-nav-badge">20条</span></div>
 <div class="sb-nav-item" data-rpt="education"><span class="sb-nav-icon">🎓</span><span class="sb-nav-text">教育新闻</span><span class="sb-nav-badge">20条</span></div>
 <div class="sb-nav-item" data-rpt="automation"><span class="sb-nav-icon">⚡</span><span class="sb-nav-text">办公自动化视频</span><span class="sb-nav-badge">20个</span></div>
@@ -152,7 +152,7 @@ th,td{padding:8px 10px}
 <main class="main">
 <div class="main-header">
 <div class="main-title" id="mTitle">🌍新闻日报</div>
-<div class="main-meta" id="mMeta"><span>2026年11月28日 · 周六</span><span class="badge badge-blue">AI热点3 + 国内10 + 国际10</span></div>
+<div class="main-meta" id="mMeta"><span>2026年11月29日 · 周日</span><span class="badge badge-blue">AI热点0 + 国内10 + 国际10</span></div>
 </div>
 <div class="content" id="rptBox"></div>
 </main>
@@ -161,53 +161,51 @@ th,td{padding:8px 10px}
 const R={
 news:{
 title:'<span class="icon">🌍</span>新闻日报',
-meta:'<span>2026年11月28日 · 周六</span><span class="badge badge-blue">AI热点3 + 国内10 + 国际10</span>',
+meta:'<span>2026年11月29日 · 周日</span><span class="badge badge-blue">AI热点0 + 国内10 + 国际10</span>',
 html:`<div class="stats-row">
-<div class="stat-card"><div class="stat-num">3</div><div class="stat-label">AI 热点</div></div>
+<div class="stat-card"><div class="stat-num">0</div><div class="stat-label">AI 热点</div></div>
 <div class="stat-card"><div class="stat-num">10</div><div class="stat-label">国内新闻</div></div>
-<div class="stat-card"><div class="stat-num">6</div><div class="stat-label">国际新闻</div></div>
-<div class="stat-card"><div class="stat-num">19</div><div class="stat-label">总条数</div></div>
+<div class="stat-card"><div class="stat-num">7</div><div class="stat-label">国际新闻</div></div>
+<div class="stat-card"><div class="stat-num">17</div><div class="stat-label">总条数</div></div>
 </div>
 <div class="rpt-section">
-<div class="rpt-section-title"><span class="num">1</span>AI 热点速递（流量Top 3）</div>
-<div class="card"><div class="card-title"><span class="rnk">1</span>OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction</div><div class="card-meta">AI HOT · 行业动态 · 11月28日 <span class="card-tag tag-orange">行业动态</span></div><div class="card-summary">OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。</div></div>
-<div class="card"><div class="card-title"><span class="rnk">2</span>实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱</div><div class="card-meta">AI HOT · 技巧与观点 · 11月28日 <span class="card-tag tag-blue">技巧与观点</span></div><div class="card-summary">作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。</div></div>
-<div class="card"><div class="card-title"><span class="rnk">3</span>Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报</div><div class="card-meta">AI HOT · 技巧与观点 · 11月28日 <span class="card-tag tag-blue">技巧与观点</span></div><div class="card-summary">卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。</div></div>
+<div class="rpt-section-title"><span class="num">1</span>AI 热点速递（流量Top 0）</div>
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">2</span>国内新闻（流量Top 10）</div>
 <ol class="compact-list">
-<li><strong>商家出餐晚了配送超时由谁担责</strong> — 商家出餐晚了配送超时由谁担责 <span class="src">[头条]</span></li>
-<li><strong>悬崖边上的中国男篮能否自我救赎</strong> — 悬崖边上的中国男篮能否自我救赎 <span class="src">[头条]</span></li>
-<li><strong>14岁220cm高女孩攻防两端统治赛场</strong> — 14岁220cm高女孩攻防两端统治赛场 <span class="src">[头条]</span></li>
-<li><strong>邵永灵：乌将战火外溢引盟友不满</strong> — 邵永灵：乌将战火外溢引盟友不满 <span class="src">[头条]</span></li>
-<li><strong>梁咏琪红馆演唱会母女同台</strong> — 梁咏琪红馆演唱会母女同台 <span class="src">[头条]</span></li>
-<li><strong>把遥控器的第一下还给观众</strong> — 把遥控器的第一下还给观众 <span class="src">[头条]</span></li>
-<li><strong>广电新规首日部分电视仍有开机广告</strong> — 广电新规首日部分电视仍有开机广告 <span class="src">[头条]</span></li>
-<li><strong>“数”读前10月规上工业企业利润</strong> — “数”读前10月规上工业企业利润 <span class="src">[头条]</span></li>
-<li><strong>明朝下西洋为什么选了郑和</strong> — 明朝下西洋为什么选了郑和 <span class="src">[头条]</span></li>
-<li><strong>魏建军回应长城销量从第一掉到第九</strong> — 魏建军回应长城销量从第一掉到第九 <span class="src">[头条]</span></li>
+<li><strong>俄乌桥战愈演愈烈</strong> — 俄乌桥战愈演愈烈 <span class="src">[头条]</span></li>
+<li><strong>梅朗雄称没有人能在军事上击败中国</strong> — 梅朗雄称没有人能在军事上击败中国 <span class="src">[头条]</span></li>
+<li><strong>农村养老服务体系短板怎么补</strong> — 农村养老服务体系短板怎么补 <span class="src">[头条]</span></li>
+<li><strong>洛杉矶5.0级地震航站楼玻璃碎裂</strong> — 洛杉矶5.0级地震航站楼玻璃碎裂 <span class="src">[头条]</span></li>
+<li><strong>外国观众眼中的高交会：真的太酷了</strong> — 外国观众眼中的高交会：真的太酷了 <span class="src">[头条]</span></li>
+<li><strong>巴航天员见证中国空间站换班</strong> — 巴航天员见证中国空间站换班 <span class="src">[头条]</span></li>
+<li><strong>这波小阳春能持续多久</strong> — 这波小阳春能持续多久 <span class="src">[头条]</span></li>
+<li><strong>13岁男孩在杭州摆摊炒面</strong> — 13岁男孩在杭州摆摊炒面 <span class="src">[头条]</span></li>
+<li><strong>宝马7系所理解的豪华</strong> — 宝马7系所理解的豪华 <span class="src">[头条]</span></li>
+<li><strong>火箭狂胜残阵76人</strong> — 火箭狂胜残阵76人 <span class="src">[头条]</span></li>
 </ol>
 </div>
 <div class="rpt-section">
-<div class="rpt-section-title"><span class="num">3</span>国际新闻（流量Top 6）</div>
+<div class="rpt-section-title"><span class="num">3</span>国际新闻（流量Top 7）</div>
 <ol class="compact-list">
-<li><strong>特朗普又连发深圳APEC照片</strong> — 特朗普又连发深圳APEC照片 <span class="src">[头条]</span></li>
-<li><strong>普京与印度AI领域天才少年自拍</strong> — 普京与印度AI领域天才少年自拍 <span class="src">[头条]</span></li>
-<li><strong>乌克兰男性为躲征召和岳母结婚</strong> — 乌克兰男性为躲征召和岳母结婚 <span class="src">[头条]</span></li>
-<li><strong>日本大幅抛售美债背后</strong> — 日本大幅抛售美债背后 <span class="src">[头条]</span></li>
-<li><strong>日本可能发生大规模地震 中使馆提醒</strong> — 近期，中国驻日本大使馆再次提醒在日本的中国公民防范地震等灾害，建议储备至少一周饮用水、食品及防灾急救用品等应急物资，并登记“中国领事”信息以便及时得到救助。此前 <span class="src">[百度]</span></li>
-<li><strong>以色列暗杀失败</strong> — 11月27日，哈马斯政治局成员表示，该组织政治局主席哈亚最小的儿子在以军当天对加沙城西部住宅的无人机袭击中幸存，其妻受重伤。哈马斯随后发表声明谴责此次袭击，指责 <span class="src">[百度]</span></li>
+<li><strong>曝伊朗曾用星链为打击美军提供支持</strong> — 曝伊朗曾用星链为打击美军提供支持 <span class="src">[头条]</span></li>
+<li><strong>专家谈日本扩军：不可能停下脚步</strong> — 专家谈日本扩军：不可能停下脚步 <span class="src">[头条]</span></li>
+<li><strong>日本前首相为日本侵略历史道歉</strong> — 11月28日，日本前首相鸠山由纪夫在冲绳出席“日中永不再战之碑”揭幕仪式时，对日本过去的侵略历史表示深刻反省和诚挚歉意，称日本不应忘记历史、重蹈覆辙。 <span class="src">[百度]</span></li>
+<li><strong>韩国女主播直播时iPhoneDuo当场爆屏</strong> — 近日，一韩国女主播直播展开苹果iPhone Duo时内屏当场爆裂漏液。此前10月23日该机上市后，已有消费者反映内屏开裂问题，苹果承认少量设备存在故障但未公布原 <span class="src">[百度]</span></li>
+<li><strong>梅朗雄：不会帮美国人对付中国人</strong> — 当地时间11月27日，法国“不屈法国”领导人梅朗雄在柏林表示，法国不想与中国发生战争，也不会帮助美国人去对付中国人，若当选法国总统将立刻启动与华对话。 <span class="src">[百度]</span></li>
+<li><strong>中方四问美国驻多米尼加大使</strong> — 连日来，美国驻多米尼加大使一再表态，施压要求全面排除中国通信设备。中国驻多米尼加使馆对此表示强烈不满，向美大使提出“四问”：质问美方凭何垄断“可信”定义权及决定 <span class="src">[百度]</span></li>
+<li><strong>日本长崎篡改“南京大屠杀”展陈表述</strong> — 据日本媒体27日报道，日本长崎市公布长崎原子弹爆炸资料馆解说文本方案，将“南京大屠杀”表述改为“南京事件”。长崎市政府宣称此改动参考了日本主流教科书及外务省官网 <span class="src">[百度]</span></li>
 </ol>
 </div>
 <div class="observation">
 <div class="observation-title">今日观察</div>
-<p><strong>AI行业</strong>：今日AI热点关键词：OpenBMB 点评 Inte, 实测支付宝 SkillPay：, Antigravity 实用技。热度最高为"OpenBMB 点评 InternLM "。</p><p><strong>国内</strong>：国内热搜关键词：商家出餐晚了配送超时由谁担责, 悬崖边上的中国男篮能否自我救赎, 14岁220cm高女孩攻防两端。</p><p><strong>国际</strong>：国际焦点：特朗普又连发深圳APEC照片, 普京与印度AI领域天才少年自拍, 乌克兰男性为躲征召和岳母结婚。</p>
+<p><strong>AI行业</strong>：今日AI热点关键词：。</p><p><strong>国内</strong>：国内热搜关键词：俄乌桥战愈演愈烈, 梅朗雄称没有人能在军事上击败中, 农村养老服务体系短板怎么补。</p><p><strong>国际</strong>：国际焦点：曝伊朗曾用星链为打击美军提供支, 专家谈日本扩军：不可能停下脚步, 日本前首相为日本侵略历史道歉。</p>
 </div>`
 },
 training:{
 title:'<span class="icon">📚</span>培训行业日报',
-meta:'<span>2026年11月28日 · 周六</span><span class="badge badge-green">流量Top 20</span>',
+meta:'<span>2026年11月29日 · 周日</span><span class="badge badge-green">流量Top 20</span>',
 html:`<div class="stats-row">
 <div class="stat-card"><div class="stat-num">20</div><div class="stat-label">热门条目</div></div>
 <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">详细卡片</div></div>
@@ -215,41 +213,44 @@ html:`<div class="stats-row">
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">1</span>流量Top 5（详细）</div>
-<div class="card" style="border-left:4px solid #ef4444"><div class="card-title"><span class="rnk">1</span>年仅38岁！WWE巨星医疗并发症去世</div>
-<div class="card-meta">热度搜索 · 百度 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<div class="card-summary">11月28日，WWE在官方宣布，著名职业摔角手布朗森-里德（本名杰梅因-海利）因为医疗并发症不幸去世，年仅38岁。11月7日，海利在沙特利雅得举行的赛事上受重伤，随后11月中旬回到美国继续康复，最终仍因并发症离世。</div>
-<a class="card-link" href="https://www.baidu.com/s?wd=%E5%B9%B4%E4%BB%8538%E5%B2%81%EF%BC%81WWE%E5%B7%A8%E6%98%9F%E5%8C%BB%E7%96%97%E5%B9%B6%E5%8F%91%E7%97%87%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
-<div class="card" style="border-left:4px solid #f59e0b"><div class="card-title"><span class="rnk">2</span>商家出餐晚了配送超时由谁担责</div>
-<div class="card-meta">热度搜索 · 头条 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.toutiao.com/trending/7712767059399000586/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712767059399000586%22%2C%22hot_board_impr_id%22%3A%222026112813490795F93AC277AEE303DDA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%95%86%E5%AE%B6%E5%87%BA%E9%A4%90%E6%99%9A%E4%BA%86%E9%85%8D%E9%80%81%E8%B6%85%E6%97%B6%E7%94%B1%E8%B0%81%E6%8B%85%E8%B4%A3%22%7D&rank=&style_id=40132&topic_id=7712767059399000586" target="_blank">阅读原文 →</a></div>
-<div class="card" style="border-left:4px solid #ef4444"><div class="card-title"><span class="rnk">3</span>悬崖边上的中国男篮能否自我救赎</div>
-<div class="card-meta">热度搜索 · 头条 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.toutiao.com/trending/7713086890554953242/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713086890554953242%22%2C%22hot_board_impr_id%22%3A%222026112813490795F93AC277AEE303DDA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%82%AC%E5%B4%96%E8%BE%B9%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%83%BD%E5%90%A6%E8%87%AA%E6%88%91%E6%95%91%E8%B5%8E%22%7D&rank=&style_id=40132&topic_id=7713086890554953242" target="_blank">阅读原文 →</a></div>
-<div class="card" style="border-left:4px solid #3b82f6"><div class="card-title"><span class="rnk">4</span>14岁220cm高女孩攻防两端统治赛场</div>
-<div class="card-meta">热度搜索 · 头条 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.toutiao.com/trending/7712800443483783730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712800443483783730%22%2C%22hot_board_impr_id%22%3A%222026112813490795F93AC277AEE303DDA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2214%E5%B2%81220cm%E9%AB%98%E5%A5%B3%E5%AD%A9%E6%94%BB%E9%98%B2%E4%B8%A4%E7%AB%AF%E7%BB%9F%E6%B2%BB%E8%B5%9B%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7712800443483783730" target="_blank">阅读原文 →</a></div>
-<div class="card" style="border-left:4px solid #3b82f6"><div class="card-title"><span class="rnk">5</span>邵永灵：乌将战火外溢引盟友不满</div>
-<div class="card-meta">热度搜索 · 头条 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.toutiao.com/trending/7713054258848861739/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713054258848861739%22%2C%22hot_board_impr_id%22%3A%222026112813490795F93AC277AEE303DDA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E4%B9%8C%E5%B0%86%E6%88%98%E7%81%AB%E5%A4%96%E6%BA%A2%E5%BC%95%E7%9B%9F%E5%8F%8B%E4%B8%8D%E6%BB%A1%22%7D&rank=&style_id=40132&topic_id=7713054258848861739" target="_blank">阅读原文 →</a></div>
+<div class="card" style="border-left:4px solid #ef4444"><div class="card-title"><span class="rnk">1</span>国乒职业生涯不再单行道</div>
+<div class="card-meta">热度搜索 · 头条 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<a class="card-link" href="https://www.toutiao.com/trending/7712892725305065514/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712892725305065514%22%2C%22hot_board_impr_id%22%3A%22202611291257189A46F8F3B994983628B4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%B9%92%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E4%B8%8D%E5%86%8D%E5%8D%95%E8%A1%8C%E9%81%93%22%7D&rank=&style_id=40132&topic_id=7712892725305065514" target="_blank">阅读原文 →</a></div>
+<div class="card" style="border-left:4px solid #f59e0b"><div class="card-title"><span class="rnk">2</span>“20万办篮球二级运动员证”系骗局</div>
+<div class="card-meta">热度搜索 · 百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">11月28日，河南省球类运动中心发布声明称，网传“20万元代办河南篮球省锦标赛二级运动员证书、预定参赛名额”等均为虚假骗局，不存在花钱买名额、办证渠道。此前，据媒体报道，有中间人20万元兜售参赛名额并称可代办证书。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=%E2%80%9C20%E4%B8%87%E5%8A%9E%E7%AF%AE%E7%90%83%E4%BA%8C%E7%BA%A7%E8%BF%90%E5%8A%A8%E5%91%98%E8%AF%81%E2%80%9D%E7%B3%BB%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card" style="border-left:4px solid #ef4444"><div class="card-title"><span class="rnk">3</span>Kimi唐飞虎发长文宣布离职</div>
+<div class="card-meta">热度搜索 · 百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">11月29日，月之暗面（Kimi）开发者关系负责人唐飞虎发长文宣布离职，并引用Anthropic招聘信息配文“捞捞我”求职，引发热议。谈及离职原因，唐飞虎表示其个人状态及历史言论对公司造成负面影响，致使难以正常工作。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=Kimi%E5%94%90%E9%A3%9E%E8%99%8E%E5%8F%91%E9%95%BF%E6%96%87%E5%AE%A3%E5%B8%83%E7%A6%BB%E8%81%8C&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card" style="border-left:4px solid #3b82f6"><div class="card-title"><span class="rnk">4</span>央企密集释放就业岗位</div>
+<div class="card-meta">热度搜索 · 百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">截至11月下旬，47家央企密集启动新一轮招聘。国家数据集团社招设204个岗位，工作地点均设在雄安新区，涵盖AI算法等前沿领域，其招聘阅读量超十万位列榜首。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%AF%86%E9%9B%86%E9%87%8A%E6%94%BE%E5%B0%B1%E4%B8%9A%E5%B2%97%E4%BD%8D&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card" style="border-left:4px solid #3b82f6"><div class="card-title"><span class="rnk">5</span>用户规模突破8.5亿 千亿新赛道爆发</div>
+<div class="card-meta">热度搜索 · 百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">近年来，全国微短剧用户规模破8.5亿，市场迈入千亿量级。多地布局“微短剧+文旅”模式，通过线上引流带动线下消费。专家指出，短剧是赋能文旅的手段，想要从“一阵火”到“长久红”，核心在内容与运营，需构建可持续开发模式。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=%E7%94%A8%E6%88%B7%E8%A7%84%E6%A8%A1%E7%AA%81%E7%A0%B48.5%E4%BA%BF+%E5%8D%83%E4%BA%BF%E6%96%B0%E8%B5%9B%E9%81%93%E7%88%86%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">2</span>排行榜 6-20</div>
 <ol class="compact-list" start="6">
-<li><strong>梁咏琪红馆演唱会母女同台</strong> <span class="src">[头条]</span></li>
-<li><strong>特朗普又连发深圳APEC照片</strong> <span class="src">[头条]</span></li>
-<li><strong>把遥控器的第一下还给观众</strong> <span class="src">[头条]</span></li>
-<li><strong>广电新规首日部分电视仍有开机广告</strong> <span class="src">[头条]</span></li>
-<li><strong>“数”读前10月规上工业企业利润</strong> <span class="src">[头条]</span></li>
-<li><strong>明朝下西洋为什么选了郑和</strong> <span class="src">[头条]</span></li>
-<li><strong>魏建军回应长城销量从第一掉到第九</strong> <span class="src">[头条]</span></li>
-<li><strong>国家队抄底力度已超“924”</strong> <span class="src">[头条]</span></li>
-<li><strong>河南气温开启过山车模式</strong> <span class="src">[头条]</span></li>
-<li><strong>三只松鼠让员工住毛坯房是鼠目寸光</strong> <span class="src">[头条]</span></li>
-<li><strong>梁靖崑将赴俄超打球</strong> <span class="src">[头条]</span></li>
-<li><strong>陈吉宁等被查 中纪委发声</strong> <span class="src">[头条]</span></li>
-<li><strong>中国U17队欲冲击世少赛16强</strong> <span class="src">[头条]</span></li>
-<li><strong>油价将于12月10日24时调整</strong> <span class="src">[头条]</span></li>
-<li><strong>普京与印度AI领域天才少年自拍</strong> <span class="src">[头条]</span></li>
+<li><strong>俄乌桥战愈演愈烈</strong> <span class="src">[头条]</span></li>
+<li><strong>曝伊朗曾用星链为打击美军提供支持</strong> <span class="src">[头条]</span></li>
+<li><strong>梅朗雄称没有人能在军事上击败中国</strong> <span class="src">[头条]</span></li>
+<li><strong>农村养老服务体系短板怎么补</strong> <span class="src">[头条]</span></li>
+<li><strong>洛杉矶5.0级地震航站楼玻璃碎裂</strong> <span class="src">[头条]</span></li>
+<li><strong>外国观众眼中的高交会：真的太酷了</strong> <span class="src">[头条]</span></li>
+<li><strong>巴航天员见证中国空间站换班</strong> <span class="src">[头条]</span></li>
+<li><strong>这波小阳春能持续多久</strong> <span class="src">[头条]</span></li>
+<li><strong>13岁男孩在杭州摆摊炒面</strong> <span class="src">[头条]</span></li>
+<li><strong>宝马7系所理解的豪华</strong> <span class="src">[头条]</span></li>
+<li><strong>火箭狂胜残阵76人</strong> <span class="src">[头条]</span></li>
+<li><strong>霍启山娜然宣布恋情</strong> <span class="src">[头条]</span></li>
+<li><strong>开舱手苏黎明迎接神二十三乘组回家</strong> <span class="src">[头条]</span></li>
+<li><strong>成毅一路小跑入场少年感扑面而来</strong> <span class="src">[头条]</span></li>
+<li><strong>国乒夺混团世界杯开门红</strong> <span class="src">[头条]</span></li>
 </ol>
 </div>
 <div class="observation">
@@ -259,7 +260,7 @@ html:`<div class="stats-row">
 },
 education:{
 title:'<span class="icon">🎓</span>教育新闻日报',
-meta:'<span>2026年11月28日 · 周六</span><span class="badge badge-orange">流量Top 20</span>',
+meta:'<span>2026年11月29日 · 周日</span><span class="badge badge-orange">流量Top 20</span>',
 html:`<div class="stats-row">
 <div class="stat-card"><div class="stat-num">20</div><div class="stat-label">热门条目</div></div>
 <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">详细卡片</div></div>
@@ -267,43 +268,42 @@ html:`<div class="stats-row">
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">1</span>流量Top 5（详细）</div>
-<div class="card"><div class="card-title"><span class="rnk">1</span>董明珠回应不招留学生争议</div>
-<div class="card-meta">头条 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.toutiao.com/trending/7712420530217107510/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227712420530217107510%22%2C%22hot_board_impr_id%22%3A%222026112813490795F93AC277AEE303DDA7%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%91%A3%E6%98%8E%E7%8F%A0%E5%9B%9E%E5%BA%94%E4%B8%8D%E6%8B%9B%E7%95%99%E5%AD%A6%E7%94%9F%E4%BA%89%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7712420530217107510" target="_blank">阅读原文 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">2</span>高校将“僵尸车”改成共享单车</div>
-<div class="card-meta">百度 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<div class="card-summary">近日，中南财经政法大学一批“小红车”引发热议。毕业生遗留的自行车成为“僵尸车”影响校园环境，该校对800多辆无主车公示后，精挑306辆翻新维修，变身为不上锁、不收费的校内共享单车供师生免费骑行。</div>
-<a class="card-link" href="https://www.baidu.com/s?wd=%E9%AB%98%E6%A0%A1%E5%B0%86%E2%80%9C%E5%83%B5%E5%B0%B8%E8%BD%A6%E2%80%9D%E6%94%B9%E6%88%90%E5%85%B1%E4%BA%AB%E5%8D%95%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">3</span>在职教师出卖3.5万余条学生信息</div>
-<div class="card-meta">百度 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<a class="card-link" href="https://www.baidu.com/s?wd=%E5%9C%A8%E8%81%8C%E6%95%99%E5%B8%88%E5%87%BA%E5%8D%963.5%E4%B8%87%E4%BD%99%E6%9D%A1%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">4</span>月球上盖房子砖从哪里来</div>
-<div class="card-meta">百度 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<div class="card-summary">如果人类在月球上建房子，砖从哪里来？11月28日，哈尔滨工业大学团队提出一种新型太阳能聚光器，为月壤熔融提供新方案，从而可以使用月球土壤烧砖。该聚光器通过3面镜子汇聚阳光，推算在月球焦点温度可达1326摄氏度，可熔化绝大部分月壤矿物。</div>
-<a class="card-link" href="https://www.baidu.com/s?wd=%E6%9C%88%E7%90%83%E4%B8%8A%E7%9B%96%E6%88%BF%E5%AD%90%E7%A0%96%E4%BB%8E%E5%93%AA%E9%87%8C%E6%9D%A5&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">5</span>幼儿园硬核体能练习出圈</div>
-<div class="card-meta">百度 · 11月28日 <span class="card-tag tag-blue">热搜</span></div>
-<div class="card-summary">硬核！近日，山东一幼儿园体能练习“出圈”：踩滚筒、摇呼啦圈、转手绢、单腿支撑运双球，场面堪比“杂技团”。</div>
-<a class="card-link" href="https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E7%A1%AC%E6%A0%B8%E4%BD%93%E8%83%BD%E7%BB%83%E4%B9%A0%E5%87%BA%E5%9C%88&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">1</span>央企密集释放就业岗位</div>
+<div class="card-meta">百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">截至11月下旬，47家央企密集启动新一轮招聘。国家数据集团社招设204个岗位，工作地点均设在雄安新区，涵盖AI算法等前沿领域，其招聘阅读量超十万位列榜首。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=%E5%A4%AE%E4%BC%81%E5%AF%86%E9%9B%86%E9%87%8A%E6%94%BE%E5%B0%B1%E4%B8%9A%E5%B2%97%E4%BD%8D&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">2</span>荆州：举全市之力支持长江大学双一流</div>
+<div class="card-meta">百度 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<div class="card-summary">11月26日，荆州市支持长江大学“双一流”建设现场办公会召开。荆州市委书记李迎伟强调，要举全市之力支持长江大学冲刺新一轮“双一流”，巩固石油与天然气工程学科领先地位，确保在新一轮遴选中跻身一流学科建设行列，实现名校名城双向奔赴。</div>
+<a class="card-link" href="https://www.baidu.com/s?wd=%E8%8D%86%E5%B7%9E%EF%BC%9A%E4%B8%BE%E5%85%A8%E5%B8%82%E4%B9%8B%E5%8A%9B%E6%94%AF%E6%8C%81%E9%95%BF%E6%B1%9F%E5%A4%A7%E5%AD%A6%E5%8F%8C%E4%B8%80%E6%B5%81&sa=fyb_news&rsv_dl=fyb_news" target="_blank">阅读原文 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">3</span>俄乌桥战愈演愈烈</div>
+<div class="card-meta">头条 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<a class="card-link" href="https://www.toutiao.com/trending/7713385119435866154/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713385119435866154%22%2C%22hot_board_impr_id%22%3A%22202611291257189A46F8F3B994983628B4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E4%B9%8C%E6%A1%A5%E6%88%98%E6%84%88%E6%BC%94%E6%84%88%E7%83%88%22%7D&rank=&style_id=40132&topic_id=7713385119435866154" target="_blank">阅读原文 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">4</span>曝伊朗曾用星链为打击美军提供支持</div>
+<div class="card-meta">头条 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<a class="card-link" href="https://www.toutiao.com/trending/7713392146782404627/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713392146782404627%22%2C%22hot_board_impr_id%22%3A%22202611291257189A46F8F3B994983628B4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9B%9D%E4%BC%8A%E6%9C%97%E6%9B%BE%E7%94%A8%E6%98%9F%E9%93%BE%E4%B8%BA%E6%89%93%E5%87%BB%E7%BE%8E%E5%86%9B%E6%8F%90%E4%BE%9B%E6%94%AF%E6%8C%81%22%7D&rank=&style_id=40132&topic_id=7713392146782404627" target="_blank">阅读原文 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">5</span>梅朗雄称没有人能在军事上击败中国</div>
+<div class="card-meta">头条 · 11月29日 <span class="card-tag tag-blue">热搜</span></div>
+<a class="card-link" href="https://www.toutiao.com/trending/7713187886937751571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713187886937751571%22%2C%22hot_board_impr_id%22%3A%22202611291257189A46F8F3B994983628B4%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%A2%85%E6%9C%97%E9%9B%84%E7%A7%B0%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7713187886937751571" target="_blank">阅读原文 →</a></div>
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">2</span>排行榜 6-20</div>
 <ol class="compact-list" start="6">
-<li><strong>商家出餐晚了配送超时由谁担责</strong> <span class="src">[头条]</span></li>
-<li><strong>悬崖边上的中国男篮能否自我救赎</strong> <span class="src">[头条]</span></li>
-<li><strong>14岁220cm高女孩攻防两端统治赛场</strong> <span class="src">[头条]</span></li>
-<li><strong>邵永灵：乌将战火外溢引盟友不满</strong> <span class="src">[头条]</span></li>
-<li><strong>梁咏琪红馆演唱会母女同台</strong> <span class="src">[头条]</span></li>
-<li><strong>特朗普又连发深圳APEC照片</strong> <span class="src">[头条]</span></li>
-<li><strong>把遥控器的第一下还给观众</strong> <span class="src">[头条]</span></li>
-<li><strong>广电新规首日部分电视仍有开机广告</strong> <span class="src">[头条]</span></li>
-<li><strong>“数”读前10月规上工业企业利润</strong> <span class="src">[头条]</span></li>
-<li><strong>明朝下西洋为什么选了郑和</strong> <span class="src">[头条]</span></li>
-<li><strong>魏建军回应长城销量从第一掉到第九</strong> <span class="src">[头条]</span></li>
-<li><strong>国家队抄底力度已超“924”</strong> <span class="src">[头条]</span></li>
-<li><strong>河南气温开启过山车模式</strong> <span class="src">[头条]</span></li>
-<li><strong>三只松鼠让员工住毛坯房是鼠目寸光</strong> <span class="src">[头条]</span></li>
-<li><strong>梁靖崑将赴俄超打球</strong> <span class="src">[头条]</span></li>
+<li><strong>农村养老服务体系短板怎么补</strong> <span class="src">[头条]</span></li>
+<li><strong>洛杉矶5.0级地震航站楼玻璃碎裂</strong> <span class="src">[头条]</span></li>
+<li><strong>外国观众眼中的高交会：真的太酷了</strong> <span class="src">[头条]</span></li>
+<li><strong>巴航天员见证中国空间站换班</strong> <span class="src">[头条]</span></li>
+<li><strong>这波小阳春能持续多久</strong> <span class="src">[头条]</span></li>
+<li><strong>13岁男孩在杭州摆摊炒面</strong> <span class="src">[头条]</span></li>
+<li><strong>宝马7系所理解的豪华</strong> <span class="src">[头条]</span></li>
+<li><strong>火箭狂胜残阵76人</strong> <span class="src">[头条]</span></li>
+<li><strong>霍启山娜然宣布恋情</strong> <span class="src">[头条]</span></li>
+<li><strong>开舱手苏黎明迎接神二十三乘组回家</strong> <span class="src">[头条]</span></li>
+<li><strong>成毅一路小跑入场少年感扑面而来</strong> <span class="src">[头条]</span></li>
+<li><strong>国乒夺混团世界杯开门红</strong> <span class="src">[头条]</span></li>
+<li><strong>中国空间站第九次在轨交接完成</strong> <span class="src">[头条]</span></li>
+<li><strong>男子失明36年种20亩地养21头猪</strong> <span class="src">[头条]</span></li>
+<li><strong>马斯克再画大饼</strong> <span class="src">[头条]</span></li>
 </ol>
 </div>
 <div class="observation">
@@ -313,16 +313,31 @@ html:`<div class="stats-row">
 },
 automation:{
 title:'<span class="icon">⚡</span>办公自动化学习视频',
-meta:'<span>2026年11月28日 · 周六</span><span class="badge badge-orange">播放量Top 20</span>',
+meta:'<span>2026年11月29日 · 周日</span><span class="badge badge-orange">播放量Top 20</span>',
 html:`<div class="stats-row">
 <div class="stat-card"><div class="stat-num">20</div><div class="stat-label">热门视频</div></div>
-<div class="stat-card"><div class="stat-num">666.2万</div><div class="stat-label">最高播放</div></div>
+<div class="stat-card"><div class="stat-num">1251.7万</div><div class="stat-label">最高播放</div></div>
 <div class="stat-card"><div class="stat-num">B站</div><div class="stat-label">主平台</div></div>
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">1</span>播放量Top 5（详细）</div>
-<div class="card"><div class="card-title"><span class="rnk">1</span>2026必看！全网最新最细最实用Excel零基础入门到精通全套教程！专为零基础小白打造！内容富含Excel表格基础操作、实用函数讲解、项目实战等！</div>
-<div class="card-meta">B站 · UP主：之了学吧 · 播放量：666.2万 <span class="card-tag tag-blue">EXCEL</span><span class="card-tag tag-blue">2023最新</span></div>
+<div class="card"><div class="card-title"><span class="rnk">1</span>EXCEL教程 | 拜托三连了！全B站最用心（没有之一）的EXCEL免费课程！OFFICE/WPS/表格/EXCEL函数/EXCEL技巧/数据分析/办公软件</div>
+<div class="card-meta">B站 · UP主：别怕Ai · 播放量：1251.7万 <span class="card-tag tag-blue">EXCEL</span><span class="card-tag tag-blue">EXCEL技巧</span></div>
+<div class="card-summary">B生所学已更新2023年最新AI&PPT新课程：BV1t14y1C7P4 ，教你利用AI提高PPT生产力，真正实现高效办公 
+
+欢迎来到我们的B生所学系列课的第三辑-Excel系列课程；本系列课程是由我们EXCEL老师：若梦老师为大家带来</div>
+<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:100.0%"></span></span> 100.0%</div>
+<a class="card-link" href="http://www.bilibili.com/video/av547421812" target="_blank">观看视频 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">2</span>PPT教程 | PPT高手之路，零基础做出高逼格PPT，免费PPT设计制作技巧教学！OFFICE/WPS/演示/幻灯片/PPT模板/keynote/汇报/总结</div>
+<div class="card-meta">B站 · UP主：L叔的播客 · 播放量：1211.0万 <span class="card-tag tag-blue">职场</span><span class="card-tag tag-blue">PPT课程</span></div>
+<div class="card-summary">B生所学已更新2023年最新AI&PPT新课程：BV1t14y1C7P4 ，教你利用AI提高PPT生产力，真正实现高效办公
+
+站酷百万人气设计师，演界网“首席”；
+《PPT硬核审美训练营》主讲老师，亲手调教的学员累计超过20000人，全平台</div>
+<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:96.7%"></span></span> 96.7%</div>
+<a class="card-link" href="http://www.bilibili.com/video/av840834065" target="_blank">观看视频 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">3</span>2026必看！全网最新最细最实用Excel零基础入门到精通全套教程！专为零基础小白打造！内容富含Excel表格基础操作、实用函数讲解、项目实战等！</div>
+<div class="card-meta">B站 · UP主：之了学吧 · 播放量：666.6万 <span class="card-tag tag-blue">EXCEL</span><span class="card-tag tag-blue">2023最新</span></div>
 <div class="card-summary">搜索公众号【之了学吧】，点击添加助教老师获取视频文档
 
 Word零基础到精通→BV17v4y1j7CY
@@ -333,60 +348,44 @@ VBA零基础到精通→BV1ax4y1V7qi
 
 VBA实战→BV1xx4y1N7mo
 </div>
-<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:100.0%"></span></span> 100.0%</div>
+<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:53.3%"></span></span> 53.3%</div>
 <a class="card-link" href="http://www.bilibili.com/video/av737382980" target="_blank">观看视频 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">2</span>【全套】Word自学教程从小白到高手超详细讲解（Word教程、Word零基础入门起步）</div>
-<div class="card-meta">B站 · UP主：爱知趣教育 · 播放量：643.4万 <span class="card-tag tag-blue">word高效办公</span><span class="card-tag tag-blue">word教程视频全集</span></div>
+<div class="card"><div class="card-title"><span class="rnk">4</span>【全套】Word自学教程从小白到高手超详细讲解（Word教程、Word零基础入门起步）</div>
+<div class="card-meta">B站 · UP主：爱知趣教育 · 播放量：643.6万 <span class="card-tag tag-blue">word高效办公</span><span class="card-tag tag-blue">word教程视频全集</span></div>
 <div class="card-summary">欢迎加入Word学习群：175453351期待你加入
 我们只做精品课
 本套教程对word软件从基础入门到深入应用做了系统性的介绍，包括基本功能的使用，及实际提高的应用，文本的高效选择，图文混排，个人简历的设计，封面的设计等，内容详尽，语言简</div>
-<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:96.6%"></span></span> 96.6%</div>
+<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:51.4%"></span></span> 51.4%</div>
 <a class="card-link" href="http://www.bilibili.com/video/av9261220" target="_blank">观看视频 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">3</span>【2022最新全套】Excel零基础入门进阶到函数，Excel自学教程从小白到高手入门起步超详细实操教程（Excel教程、Excel函数、Excel技巧）</div>
-<div class="card-meta">B站 · UP主：财务大管家 · 播放量：525.1万 <span class="card-tag tag-blue">教育</span><span class="card-tag tag-blue">EXCEL函数</span></div>
-<div class="card-summary">https://www.youtube.com/playlist?list=PL7enJ2-v6SPm-EHMuRMCG7R7C-vXQugNM
-Excel自学教程从小白到高手超详细实操教程</div>
-<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:78.8%"></span></span> 78.8%</div>
-<a class="card-link" href="http://www.bilibili.com/video/av337823979" target="_blank">观看视频 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">4</span>【办公软件实操】Excel、Word自学教程 从小白到高手 零基础入门起步 表格/EXCEL函数/EXCEL技巧/数据分析/办公软件教学</div>
-<div class="card-meta">B站 · UP主：职上充电站 · 播放量：326.8万 <span class="card-tag tag-blue">EXCEL教程</span><span class="card-tag tag-blue">OFFICE</span></div>
-<div class="card-summary">求关注</div>
-<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:49.0%"></span></span> 49.0%</div>
-<a class="card-link" href="http://www.bilibili.com/video/av811115813" target="_blank">观看视频 →</a></div>
-<div class="card"><div class="card-title"><span class="rnk">5</span>【自学WPS教程】2026必看！带你真正掌握WPS办公！全网最新最细最实用WPS零基础入门到精通全套教程！内含Excel基础操作、函数设计、数据透视表等</div>
-<div class="card-meta">B站 · UP主：之了学吧 · 播放量：172.8万 <span class="card-tag tag-blue">EXCEL</span><span class="card-tag tag-blue">学习</span></div>
-<div class="card-summary">搜索公众号【之了学吧】，点击添加助教老师获取视频文档
-
-Excel零基础到精通→BV1wD4y1V7ZU
-
-PPT零基础到精通→BV1384y137wy
-
-Word零基础到精通→BV17v4y1j7CY
-
-Excel动态考勤</div>
-<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:25.9%"></span></span> 25.9%</div>
-<a class="card-link" href="http://www.bilibili.com/video/av273997011" target="_blank">观看视频 →</a></div>
+<div class="card"><div class="card-title"><span class="rnk">5</span>Excel教程 | 拜托三连了！全 B 站最用心（没有之一）的Excel小白到高手系列教程，职场人必存全套office办公软件教学</div>
+<div class="card-meta">B站 · UP主：爱知趣教育 · 播放量：559.5万 <span class="card-tag tag-blue">Excel小白</span><span class="card-tag tag-blue">办公软件</span></div>
+<div class="card-summary">还在为 Excel 加班熬夜？这套小白进阶高手教程帮你少走弯路！ B 站用心打磨 Excel 全套系列课程，专业精品 Excel 学习群欢迎加入✨
+✅入群福利：配套练习课件 + 软件安装包免费领取 
+✅专属答疑随时问
+拒绝零散碎片教程，全套</div>
+<div class="card-meta">热度：<span class="heat-bar"><span class="heat-fill" style="width:44.7%"></span></span> 44.7%</div>
+<a class="card-link" href="http://www.bilibili.com/video/av5614436" target="_blank">观看视频 →</a></div>
 </div>
 <div class="rpt-section">
 <div class="rpt-section-title"><span class="num">2</span>完整排行榜 6-20</div>
 <table>
 <thead><tr><th>序号</th><th>标题</th><th>平台</th><th>UP主</th><th>难度</th><th>链接</th></tr></thead>
 <tbody>
-<tr><td>6</td><td>30天 EXCEL入门到精通（完结）</td><td>B站</td><td>职场小扳手</td><td>入门</td><td><a href="http://www.bilibili.com/video/av684173670" target="_blank">观看→</a></td></tr>
-<tr><td>7</td><td>千锋教育Python全套视频教程，轻松掌握Excel、Word、PPT、邮件、爬虫、office办公自动化（宋如宁主讲）</td><td>B站</td><td>千锋教育</td><td>入门</td><td><a href="http://www.bilibili.com/video/av207647192" target="_blank">观看→</a></td></tr>
-<tr><td>8</td><td>【B站强推】2026最新版Excel零基础入门到精通全套教程，覆盖Excel函数 | 数据透视表 | 数据处理 | 数据分析全套课程</td><td>B站</td><td>Max极客菌</td><td>入门</td><td><a href="http://www.bilibili.com/video/av116719125267473" target="_blank">观看→</a></td></tr>
-<tr><td>9</td><td>Trae 保姆级教程｜AI 编程工具完整入门，实战项目手把手教学</td><td>B站</td><td>韩顺平</td><td>进阶</td><td><a href="http://www.bilibili.com/video/av115768712893172" target="_blank">观看→</a></td></tr>
-<tr><td>10</td><td>一级计算机基础及MS office应用 新思路解题视频【61~79套】</td><td>B站</td><td>新思路等考通</td><td>入门</td><td><a href="http://www.bilibili.com/video/av980970581" target="_blank">观看→</a></td></tr>
-<tr><td>11</td><td>从夯到拉，锐评 32 个 AI 编程工具！</td><td>B站</td><td>程序员鱼皮</td><td>入门</td><td><a href="http://www.bilibili.com/video/av116578532200786" target="_blank">观看→</a></td></tr>
-<tr><td>12</td><td>Python自动化办公（可能是B站内容最全的！有源代码 ，适合小白~）</td><td>B站</td><td>Python自动化办公社区</td><td>入门</td><td><a href="http://www.bilibili.com/video/av841712990" target="_blank">观看→</a></td></tr>
-<tr><td>13</td><td>【word】史上最强大、实用、全面的word教程</td><td>B站</td><td>爱知趣教育</td><td>入门</td><td><a href="http://www.bilibili.com/video/av21349338" target="_blank">观看→</a></td></tr>
-<tr><td>14</td><td>2026必看！全网最新最细最实用Word零基础入门到精通全套教程！专为零基础小白打造！内容富含文章排版，论文排版、实用技巧，行政文员必备！毕业答辩、工作总结必用</td><td>B站</td><td>之了学吧</td><td>入门</td><td><a href="http://www.bilibili.com/video/av568797139" target="_blank">观看→</a></td></tr>
-<tr><td>15</td><td>PPT小白必看！怎样在PPT中正确插入视频！</td><td>B站</td><td>小方同学营销方案Agent</td><td>入门</td><td><a href="http://www.bilibili.com/video/av567705371" target="_blank">观看→</a></td></tr>
-<tr><td>16</td><td>两种常用的免费的pdf转word格式方法 包教包会包分配</td><td>B站</td><td>小猫整天喵喵的</td><td>入门</td><td><a href="http://www.bilibili.com/video/av113187521306288" target="_blank">观看→</a></td></tr>
-<tr><td>17</td><td>如何在PPT中插入并设置超链接</td><td>B站</td><td>风会教育</td><td>入门</td><td><a href="http://www.bilibili.com/video/av416135888" target="_blank">观看→</a></td></tr>
-<tr><td>18</td><td>自费实测！这堆 AI Agent，到底哪个值得你用？【Agent大横评】</td><td>B站</td><td>三颗门牙X</td><td>入门</td><td><a href="http://www.bilibili.com/video/av117346291157971" target="_blank">观看→</a></td></tr>
-<tr><td>19</td><td>【2026自学WPS教程】还不会做Word文档？全网最新最细最实用WPS、Word零基础入门到精通全套教程！内含Word基础操作，文本编辑，案例解析。</td><td>B站</td><td>之了学吧</td><td>入门</td><td><a href="http://www.bilibili.com/video/av789915243" target="_blank">观看→</a></td></tr>
-<tr><td>20</td><td>Word2019视频教程</td><td>B站</td><td>office教程-龙龙老师</td><td>入门</td><td><a href="http://www.bilibili.com/video/av79922707" target="_blank">观看→</a></td></tr>
+<tr><td>6</td><td>【2022最新全套】Excel零基础入门进阶到函数，Excel自学教程从小白到高手入门起步超详细实操教程（Excel教程、Excel函数、Excel技巧）</td><td>B站</td><td>财务大管家</td><td>进阶</td><td><a href="http://www.bilibili.com/video/av337823979" target="_blank">观看→</a></td></tr>
+<tr><td>7</td><td>【全套】PPT自学教程从小白到高手超详细讲解（PowerPoint教程、PPT零基础入门起步）</td><td>B站</td><td>爱知趣教育</td><td>入门</td><td><a href="http://www.bilibili.com/video/av12053279" target="_blank">观看→</a></td></tr>
+<tr><td>8</td><td>5分钟，教你做个自动化软件拿来办公、刷副本、回微信 | 源码公开，开箱即用</td><td>B站</td><td>不高兴就喝水</td><td>进阶</td><td><a href="http://www.bilibili.com/video/av806829194" target="_blank">观看→</a></td></tr>
+<tr><td>9</td><td>【WPS】全套新手自学教程，从零开始超详细讲解</td><td>B站</td><td>WPS学堂</td><td>入门</td><td><a href="http://www.bilibili.com/video/av65469718" target="_blank">观看→</a></td></tr>
+<tr><td>10</td><td>Word教程 | 拜托三连了！全B站最用心（没有之一）的Word免费课程！OFFICE/WPS/办公软件/排版/论文/毕业/文档/行政/打印/标书/报告/方案</td><td>B站</td><td>别怕Ai</td><td>入门</td><td><a href="http://www.bilibili.com/video/av761944292" target="_blank">观看→</a></td></tr>
+<tr><td>11</td><td>【2026最新Codex】Codex保姆级完整教程-Codex新手保姆级教程-最强AI助手！从入门到进阶，22分钟速通Codex！【附教程文档安装包】</td><td>B站</td><td>编程大佬陈悠秀</td><td>进阶</td><td><a href="http://www.bilibili.com/video/av116707129561197" target="_blank">观看→</a></td></tr>
+<tr><td>12</td><td>【办公软件实操】Excel、Word自学教程 从小白到高手 零基础入门起步 表格/EXCEL函数/EXCEL技巧/数据分析/办公软件教学</td><td>B站</td><td>职上充电站</td><td>入门</td><td><a href="http://www.bilibili.com/video/av811115813" target="_blank">观看→</a></td></tr>
+<tr><td>13</td><td>学12分钟就能做出PPT【ppt简易制作教程】干货全拿走，开店就赚钱</td><td>B站</td><td>呆伯特PPT</td><td>入门</td><td><a href="http://www.bilibili.com/video/av291584001" target="_blank">观看→</a></td></tr>
+<tr><td>14</td><td>【自学WPS教程】2026必看！带你真正掌握WPS办公！全网最新最细最实用WPS零基础入门到精通全套教程！内含Excel基础操作、函数设计、数据透视表等</td><td>B站</td><td>之了学吧</td><td>入门</td><td><a href="http://www.bilibili.com/video/av273997011" target="_blank">观看→</a></td></tr>
+<tr><td>15</td><td>【Office教程】word全套新手自学教程，从零基础到精通</td><td>B站</td><td>大耳朵资源</td><td>入门</td><td><a href="http://www.bilibili.com/video/av628562474" target="_blank">观看→</a></td></tr>
+<tr><td>16</td><td>30天 EXCEL入门到精通（完结）</td><td>B站</td><td>职场小扳手</td><td>入门</td><td><a href="http://www.bilibili.com/video/av684173670" target="_blank">观看→</a></td></tr>
+<tr><td>17</td><td>千锋教育Python全套视频教程，轻松掌握Excel、Word、PPT、邮件、爬虫、office办公自动化（宋如宁主讲）</td><td>B站</td><td>千锋教育</td><td>入门</td><td><a href="http://www.bilibili.com/video/av207647192" target="_blank">观看→</a></td></tr>
+<tr><td>18</td><td>【B站强推】2026最新版Excel零基础入门到精通全套教程，覆盖Excel函数 | 数据透视表 | 数据处理 | 数据分析全套课程</td><td>B站</td><td>Max极客菌</td><td>入门</td><td><a href="http://www.bilibili.com/video/av116719125267473" target="_blank">观看→</a></td></tr>
+<tr><td>19</td><td>【已付费】允许白嫖！2026最新《WorkBuddy》完整版精讲课程，7天从入门到精通！附全套资料</td><td>B站</td><td>哔哩AI中文资源</td><td>入门</td><td><a href="http://www.bilibili.com/video/av117336258383406" target="_blank">观看→</a></td></tr>
+<tr><td>20</td><td>【全集】孙兴华《中文讲Python从入门到办公自动化》excel、word、ppt、PDF等 Python自动化 Python办公自动化 Python自动化办公</td><td>B站</td><td>孙兴华zz</td><td>入门</td><td><a href="http://www.bilibili.com/video/av626573992" target="_blank">观看→</a></td></tr>
 </tbody>
 </table>
 </div>
